@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+llama-index
+llama-index-embeddings-openai
+llama-index-vector-stores-faiss
+python-dotenv
+pydantic
+faiss-cpu
